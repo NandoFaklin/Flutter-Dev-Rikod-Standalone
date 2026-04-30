@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "1085376794374",
+    "project_id": "rikod-standalone-e916f",
+    "storage_bucket": "rikod-standalone-e916f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1085376794374:android:3d21807b16ee764b8c5887",
+        "android_client_info": {
+          "package_name": "com.coedev.rikod_dev"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1085376794374-0mlrao1tup1frp0cm5qpbte7priu2gtc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.coedev.rikod_dev",
+            "certificate_hash": "4ebda9e7f4fe53c7e8a0b00ae8fc3c0c97199a32"
+          }
+        },
+        {
+          "client_id": "1085376794374-9h1ka96cmi5e9d8e6r2i36u8asnfo2mh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.coedev.rikod_dev",
+            "certificate_hash": "3c7537b2e5c781bf828233ba322be01b59de88fd"
+          }
+        },
+        {
+          "client_id": "1085376794374-o503ds6qnj7bdb29j7gp2gu0qkrj24nk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5XdxH2Q5pYbpbmiRH8ZswZuEI6BrPUQM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1085376794374-o503ds6qnj7bdb29j7gp2gu0qkrj24nk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1085376794374-ne94q2qv57m3osir5ci3dhodfpg00bbm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.coedev.rikodDev"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
